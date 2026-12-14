@@ -1,0 +1,3048 @@
+{
+  "rows": [
+    {
+      "index": 0,
+      "clean": false,
+      "method": "digital",
+      "reference": [
+        "INVOICE",
+        "Code: A100",
+        "Total: 120"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A100"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A100\nTotal: 120",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.942603665181176,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.0293387999990955
+    },
+    {
+      "index": 1,
+      "clean": false,
+      "method": "ocr",
+      "reference": [
+        "FATURA",
+        "Code: A101",
+        "Tutar: 120",
+        "\u00d6deme i\u015flemi"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          185,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          205,
+          229
+        ],
+        [
+          60,
+          271,
+          256,
+          306
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A101"
+        ],
+        [
+          "Tutar",
+          "120"
+        ]
+      ],
+      "text": "FATURA\nCode: A101\nTutar: 120\n\u00d6deme i\u015flemi",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.9710250076904601,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.29209810006432235
+    },
+    {
+      "index": 1,
+      "clean": true,
+      "method": "ocr",
+      "reference": [
+        "FATURA",
+        "Code: A101",
+        "Tutar: 120",
+        "\u00d6deme i\u015flemi"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          185,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          205,
+          229
+        ],
+        [
+          60,
+          271,
+          256,
+          306
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A101"
+        ],
+        [
+          "Tutar",
+          "120"
+        ]
+      ],
+      "text": "FATURA\nCode: A101\nTutar: 120\n\u00d6deme i\u015flemi",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.9025673395635763,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.2668893000809476
+    },
+    {
+      "index": 2,
+      "clean": false,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A102",
+        "Total: 120"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A102"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "",
+      "cer": 1.0,
+      "wer": 1.0,
+      "accuracy": 0,
+      "layout_precision": 0.0,
+      "layout_recall": 0.0,
+      "iou": 0.0,
+      "order": 0,
+      "cell_accuracy": null,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "seconds": 0.23082240007352084
+    },
+    {
+      "index": 2,
+      "clean": true,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A102",
+        "Total: 120"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A102"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A102\nTotal: 120",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 0.6666666666666666,
+      "layout_recall": 0.6666666666666666,
+      "iou": 0.34759687946303924,
+      "order": 0,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.2608562000095844
+    },
+    {
+      "index": 3,
+      "clean": false,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A103",
+        "Total: 120"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A103"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A103\nTotal: 120",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.9721954608332931,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.25413859996479005
+    },
+    {
+      "index": 3,
+      "clean": true,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A103",
+        "Total: 120"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A103"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A103\nTotal: 120",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.8999414063318191,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.2605336999986321
+    },
+    {
+      "index": 4,
+      "clean": false,
+      "method": "ocr",
+      "reference": [
+        "FATURA",
+        "Code: A104",
+        "Tutar: 120",
+        "\u00d6deme i\u015flemi",
+        "Office",
+        "Account"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          185,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          205,
+          229
+        ],
+        [
+          60,
+          271,
+          256,
+          306
+        ],
+        [
+          550,
+          66,
+          633,
+          89
+        ],
+        [
+          549,
+          136,
+          666,
+          159
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A104"
+        ],
+        [
+          "Tutar",
+          "120"
+        ]
+      ],
+      "text": "FATURA\nCode: A104\nTutar: 120\n\u00d6deme i\u015flemi\nOffice\nAccount",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.9763764164822725,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.26473479997366667
+    },
+    {
+      "index": 4,
+      "clean": true,
+      "method": "ocr",
+      "reference": [
+        "FATURA",
+        "Code: A104",
+        "Tutar: 120",
+        "\u00d6deme i\u015flemi",
+        "Office",
+        "Account"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          185,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          205,
+          229
+        ],
+        [
+          60,
+          271,
+          256,
+          306
+        ],
+        [
+          550,
+          66,
+          633,
+          89
+        ],
+        [
+          549,
+          136,
+          666,
+          159
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A104"
+        ],
+        [
+          "Tutar",
+          "120"
+        ]
+      ],
+      "text": "FATURA\nCode: A104\nTutar: 120\n\u00d6deme i\u015flemi\nOffice\nAccount",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.9044027370181551,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.27857849991414696
+    },
+    {
+      "index": 5,
+      "clean": false,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A105",
+        "Total: 120",
+        "Item",
+        "Count",
+        "Book",
+        "12"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ],
+        [
+          80,
+          416,
+          142,
+          439
+        ],
+        [
+          80,
+          496,
+          166,
+          519
+        ],
+        [
+          510,
+          416,
+          583,
+          439
+        ],
+        [
+          510,
+          496,
+          546,
+          519
+        ]
+      ],
+      "cells": [
+        [
+          "Item",
+          "Book"
+        ],
+        [
+          "Count",
+          "12"
+        ]
+      ],
+      "expected_fields": [
+        [
+          "Code",
+          "A105"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A105\nTotal: 120\nItem\nCount\nBook\n12",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.8410745250419492,
+      "order": 1,
+      "cell_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.2639066999545321
+    },
+    {
+      "index": 5,
+      "clean": true,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A105",
+        "Total: 120",
+        "Item",
+        "Count",
+        "Book",
+        "12"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ],
+        [
+          80,
+          416,
+          142,
+          439
+        ],
+        [
+          80,
+          496,
+          166,
+          519
+        ],
+        [
+          510,
+          416,
+          583,
+          439
+        ],
+        [
+          510,
+          496,
+          546,
+          519
+        ]
+      ],
+      "cells": [
+        [
+          "Item",
+          "Book"
+        ],
+        [
+          "Count",
+          "12"
+        ]
+      ],
+      "expected_fields": [
+        [
+          "Code",
+          "A105"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A105\nTotal: 120\nItem\nCount\nBook\n12",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.7909945053258866,
+      "order": 1,
+      "cell_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.27604649995919317
+    },
+    {
+      "index": 6,
+      "clean": false,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A106",
+        "Total: 120",
+        "Item",
+        "Count",
+        "Book",
+        "12"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ],
+        [
+          80,
+          416,
+          142,
+          439
+        ],
+        [
+          80,
+          496,
+          166,
+          519
+        ],
+        [
+          510,
+          416,
+          583,
+          439
+        ],
+        [
+          510,
+          496,
+          546,
+          519
+        ]
+      ],
+      "cells": [
+        [
+          "Item",
+          "Book"
+        ],
+        [
+          "Count",
+          "12"
+        ]
+      ],
+      "expected_fields": [
+        [
+          "Code",
+          "A106"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A106\nTotal: 120\nItem\nCount\nBook\n12",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.840738668570862,
+      "order": 1,
+      "cell_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.2686139000579715
+    },
+    {
+      "index": 6,
+      "clean": true,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A106",
+        "Total: 120",
+        "Item",
+        "Count",
+        "Book",
+        "12"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ],
+        [
+          80,
+          416,
+          142,
+          439
+        ],
+        [
+          80,
+          496,
+          166,
+          519
+        ],
+        [
+          510,
+          416,
+          583,
+          439
+        ],
+        [
+          510,
+          496,
+          546,
+          519
+        ]
+      ],
+      "cells": [
+        [
+          "Item",
+          "Book"
+        ],
+        [
+          "Count",
+          "12"
+        ]
+      ],
+      "expected_fields": [
+        [
+          "Code",
+          "A106"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A106\nTotal: 120\nItem\nCount\nBook\n12",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.7909945053258866,
+      "order": 1,
+      "cell_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.2629525000229478
+    },
+    {
+      "index": 7,
+      "clean": false,
+      "method": "ocr",
+      "reference": [
+        "FORM",
+        "Code: A107",
+        "Total: 120"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          154,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A107"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "FORM\nCode: A107\nTotal: 120",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.9670912270056551,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.246043200022541
+    },
+    {
+      "index": 7,
+      "clean": true,
+      "method": "ocr",
+      "reference": [
+        "FORM",
+        "Code: A107",
+        "Total: 120"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          154,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A107"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "FORM\nCode: A107\nTotal: 120",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.899584324035272,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.2556006000377238
+    },
+    {
+      "index": 8,
+      "clean": false,
+      "method": "digital",
+      "reference": [
+        "INVOICE",
+        "Code: A108",
+        "Total: 120"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A108"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A108\nTotal: 120",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.942603665181176,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.022655000095255673
+    },
+    {
+      "index": 9,
+      "clean": false,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A109",
+        "Total: 120"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A109"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A109\nTotal: 120",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.9721954608332931,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.2776177000487223
+    },
+    {
+      "index": 9,
+      "clean": true,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A109",
+        "Total: 120"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A109"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A109\nTotal: 120",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.8999414063318191,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.2599896000465378
+    },
+    {
+      "index": 10,
+      "clean": false,
+      "method": "ocr",
+      "reference": [
+        "FATURA",
+        "Code: A110",
+        "Tutar: 120",
+        "\u00d6deme i\u015flemi"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          185,
+          89
+        ],
+        [
+          60,
+          136,
+          225,
+          159
+        ],
+        [
+          60,
+          206,
+          205,
+          229
+        ],
+        [
+          60,
+          271,
+          256,
+          306
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A110"
+        ],
+        [
+          "Tutar",
+          "120"
+        ]
+      ],
+      "text": "",
+      "cer": 1.0,
+      "wer": 1.0,
+      "accuracy": 0,
+      "layout_precision": 0.0,
+      "layout_recall": 0.0,
+      "iou": 0.0,
+      "order": 0,
+      "cell_accuracy": null,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "seconds": 0.24878659995738417
+    },
+    {
+      "index": 10,
+      "clean": true,
+      "method": "ocr",
+      "reference": [
+        "FATURA",
+        "Code: A110",
+        "Tutar: 120",
+        "\u00d6deme i\u015flemi"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          185,
+          89
+        ],
+        [
+          60,
+          136,
+          225,
+          159
+        ],
+        [
+          60,
+          206,
+          205,
+          229
+        ],
+        [
+          60,
+          271,
+          256,
+          306
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A110"
+        ],
+        [
+          "Tutar",
+          "120"
+        ]
+      ],
+      "text": "FATURA\nCode: A110\nTutar: 120\n\u00d6deme i\u015flemi",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.9077929095926004,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.2970731999957934
+    },
+    {
+      "index": 11,
+      "clean": false,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A111",
+        "Total: 120"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          223,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A111"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A111\nTotal: 120",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.9638195745690119,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.24385570001322776
+    },
+    {
+      "index": 11,
+      "clean": true,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A111",
+        "Total: 120"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          223,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A111"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A111\nTotal: 120",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.8908522232051007,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.24971639993600547
+    },
+    {
+      "index": 12,
+      "clean": false,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A112",
+        "Total: 120",
+        "Office",
+        "Account"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          225,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ],
+        [
+          550,
+          66,
+          633,
+          89
+        ],
+        [
+          549,
+          136,
+          666,
+          159
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A112"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A112\nTotal: 120\nOffice\nAccount",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.9743208934411154,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.25351089995820075
+    },
+    {
+      "index": 12,
+      "clean": true,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A112",
+        "Total: 120",
+        "Office",
+        "Account"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          225,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ],
+        [
+          550,
+          66,
+          633,
+          89
+        ],
+        [
+          549,
+          136,
+          666,
+          159
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A112"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A112\nTotal: 120\nOffice\nAccount",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.8955652927759395,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.26881129993125796
+    },
+    {
+      "index": 13,
+      "clean": false,
+      "method": "ocr",
+      "reference": [
+        "FATURA",
+        "Code: A113",
+        "Tutar: 120",
+        "\u00d6deme i\u015flemi",
+        "Item",
+        "Count",
+        "Book",
+        "12"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          185,
+          89
+        ],
+        [
+          60,
+          136,
+          225,
+          159
+        ],
+        [
+          60,
+          206,
+          205,
+          229
+        ],
+        [
+          60,
+          271,
+          256,
+          306
+        ],
+        [
+          80,
+          416,
+          142,
+          439
+        ],
+        [
+          80,
+          496,
+          166,
+          519
+        ],
+        [
+          510,
+          416,
+          583,
+          439
+        ],
+        [
+          510,
+          496,
+          546,
+          519
+        ]
+      ],
+      "cells": [
+        [
+          "Item",
+          "Book"
+        ],
+        [
+          "Count",
+          "12"
+        ]
+      ],
+      "expected_fields": [
+        [
+          "Code",
+          "A113"
+        ],
+        [
+          "Tutar",
+          "120"
+        ]
+      ],
+      "text": "FATURA\nCode: A113\nTutar: 120\n\u00d6deme i\u015flemi\nItem\nCount\nBook\n12",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.8364583781442634,
+      "order": 1,
+      "cell_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.2668425999581814
+    },
+    {
+      "index": 13,
+      "clean": true,
+      "method": "ocr",
+      "reference": [
+        "FATURA",
+        "Code: A113",
+        "Tutar: 120",
+        "\u00d6deme i\u015flemi",
+        "Item",
+        "Count",
+        "Book",
+        "12"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          185,
+          89
+        ],
+        [
+          60,
+          136,
+          225,
+          159
+        ],
+        [
+          60,
+          206,
+          205,
+          229
+        ],
+        [
+          60,
+          271,
+          256,
+          306
+        ],
+        [
+          80,
+          416,
+          142,
+          439
+        ],
+        [
+          80,
+          496,
+          166,
+          519
+        ],
+        [
+          510,
+          416,
+          583,
+          439
+        ],
+        [
+          510,
+          496,
+          546,
+          519
+        ]
+      ],
+      "cells": [
+        [
+          "Item",
+          "Book"
+        ],
+        [
+          "Count",
+          "12"
+        ]
+      ],
+      "expected_fields": [
+        [
+          "Code",
+          "A113"
+        ],
+        [
+          "Tutar",
+          "120"
+        ]
+      ],
+      "text": "FATURA\nCode: A113\nTutar: 120\n\u00d6deme i\u015flemi\nItem\nCount\nBook\n12",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.8821401556768415,
+      "order": 1,
+      "cell_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.2813114000018686
+    },
+    {
+      "index": 14,
+      "clean": false,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A114",
+        "Total: 120",
+        "Item",
+        "Count",
+        "Book",
+        "12"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          225,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ],
+        [
+          80,
+          416,
+          142,
+          439
+        ],
+        [
+          80,
+          496,
+          166,
+          519
+        ],
+        [
+          510,
+          416,
+          583,
+          439
+        ],
+        [
+          510,
+          496,
+          546,
+          519
+        ]
+      ],
+      "cells": [
+        [
+          "Item",
+          "Book"
+        ],
+        [
+          "Count",
+          "12"
+        ]
+      ],
+      "expected_fields": [
+        [
+          "Code",
+          "A114"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A114\nTotal: 120\nItem\nCount\nBook\n12",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.8407223455785878,
+      "order": 1,
+      "cell_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.3028421000344679
+    },
+    {
+      "index": 14,
+      "clean": true,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A114",
+        "Total: 120",
+        "Item",
+        "Count",
+        "Book",
+        "12"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          225,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ],
+        [
+          80,
+          416,
+          142,
+          439
+        ],
+        [
+          80,
+          496,
+          166,
+          519
+        ],
+        [
+          510,
+          416,
+          583,
+          439
+        ],
+        [
+          510,
+          496,
+          546,
+          519
+        ]
+      ],
+      "cells": [
+        [
+          "Item",
+          "Book"
+        ],
+        [
+          "Count",
+          "12"
+        ]
+      ],
+      "expected_fields": [
+        [
+          "Code",
+          "A114"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A114\nTotal: 120\nItem\nCount\nBook\n12",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.7909864184149528,
+      "order": 1,
+      "cell_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.32280089997220784
+    },
+    {
+      "index": 15,
+      "clean": false,
+      "method": "ocr",
+      "reference": [
+        "FORM",
+        "Code: A115",
+        "Total: 120"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          154,
+          89
+        ],
+        [
+          60,
+          136,
+          225,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A115"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "FORM\nCode: A115\nTotal: 120",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.9690146528811767,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.28089819999877363
+    },
+    {
+      "index": 15,
+      "clean": true,
+      "method": "ocr",
+      "reference": [
+        "FORM",
+        "Code: A115",
+        "Total: 120"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          154,
+          89
+        ],
+        [
+          60,
+          136,
+          225,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A115"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "FORM\nCode: A115\nTotal: 120",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.8995417737458333,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.2906581999268383
+    },
+    {
+      "index": 16,
+      "clean": false,
+      "method": "digital",
+      "reference": [
+        "INVOICE",
+        "Code: A116",
+        "Total: 120"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          225,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A116"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A116\nTotal: 120",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.9387770284621011,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.023226600023917854
+    },
+    {
+      "index": 17,
+      "clean": false,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A117",
+        "Total: 120"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          225,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A117"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A117\nTotal: 120",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.9720986846886127,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.29530539992265403
+    },
+    {
+      "index": 17,
+      "clean": true,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A117",
+        "Total: 120"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          225,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A117"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A117\nTotal: 120",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.8998988560423804,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.3039327999576926
+    },
+    {
+      "index": 18,
+      "clean": false,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A118",
+        "Total: 120"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          225,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A118"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "",
+      "cer": 1.0,
+      "wer": 1.0,
+      "accuracy": 0,
+      "layout_precision": 0.0,
+      "layout_recall": 0.0,
+      "iou": 0.0,
+      "order": 0,
+      "cell_accuracy": null,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "seconds": 0.3003725999733433
+    },
+    {
+      "index": 18,
+      "clean": true,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A118",
+        "Total: 120"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          225,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A118"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A118\nTotal: 120",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.8977903122339007,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.30768269998952746
+    },
+    {
+      "index": 19,
+      "clean": false,
+      "method": "ocr",
+      "reference": [
+        "FATURA",
+        "Code: A119",
+        "Tutar: 120",
+        "\u00d6deme i\u015flemi"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          185,
+          89
+        ],
+        [
+          60,
+          136,
+          225,
+          159
+        ],
+        [
+          60,
+          206,
+          205,
+          229
+        ],
+        [
+          60,
+          271,
+          256,
+          306
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A119"
+        ],
+        [
+          "Tutar",
+          "120"
+        ]
+      ],
+      "text": "FATURA\nCode: A119\nTutar: 120\n\u00d6deme i\u015flemi",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.9756649393299639,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.3237447999417782
+    },
+    {
+      "index": 19,
+      "clean": true,
+      "method": "ocr",
+      "reference": [
+        "FATURA",
+        "Code: A119",
+        "Tutar: 120",
+        "\u00d6deme i\u015flemi"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          185,
+          89
+        ],
+        [
+          60,
+          136,
+          225,
+          159
+        ],
+        [
+          60,
+          206,
+          205,
+          229
+        ],
+        [
+          60,
+          271,
+          256,
+          306
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A119"
+        ],
+        [
+          "Tutar",
+          "120"
+        ]
+      ],
+      "text": "FATURA\nCode: A119\nTutar: 120\n\u00d6deme i\u015flemi",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.7075025733751766,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.32707780005875975
+    },
+    {
+      "index": 20,
+      "clean": false,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A120",
+        "Total: 120",
+        "Office",
+        "Account"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ],
+        [
+          550,
+          66,
+          633,
+          89
+        ],
+        [
+          549,
+          136,
+          666,
+          159
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A120"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A120\nTotal: 120\nOffice\nAccount",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.9743789591279235,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.29326069995295256
+    },
+    {
+      "index": 20,
+      "clean": true,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A120",
+        "Total: 120",
+        "Office",
+        "Account"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ],
+        [
+          550,
+          66,
+          633,
+          89
+        ],
+        [
+          549,
+          136,
+          666,
+          159
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A120"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A120\nTotal: 120\nOffice\nAccount",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.8956036072785658,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.26908970007207245
+    },
+    {
+      "index": 21,
+      "clean": false,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A121",
+        "Total: 120",
+        "Item",
+        "Count",
+        "Book",
+        "12"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ],
+        [
+          80,
+          416,
+          142,
+          439
+        ],
+        [
+          80,
+          496,
+          166,
+          519
+        ],
+        [
+          510,
+          416,
+          583,
+          439
+        ],
+        [
+          510,
+          496,
+          546,
+          519
+        ]
+      ],
+      "cells": [
+        [
+          "Item",
+          "Book"
+        ],
+        [
+          "Count",
+          "12"
+        ]
+      ],
+      "expected_fields": [
+        [
+          "Code",
+          "A121"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A121\nTotal: 120\nItem\nCount\nBook\n12",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.8393797424702772,
+      "order": 1,
+      "cell_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.26154450001195073
+    },
+    {
+      "index": 21,
+      "clean": true,
+      "method": "ocr",
+      "reference": [
+        "INVOICE",
+        "Code: A121",
+        "Total: 120",
+        "Item",
+        "Count",
+        "Book",
+        "12"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          192,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ],
+        [
+          80,
+          416,
+          142,
+          439
+        ],
+        [
+          80,
+          496,
+          166,
+          519
+        ],
+        [
+          510,
+          416,
+          583,
+          439
+        ],
+        [
+          510,
+          496,
+          546,
+          519
+        ]
+      ],
+      "cells": [
+        [
+          "Item",
+          "Book"
+        ],
+        [
+          "Count",
+          "12"
+        ]
+      ],
+      "expected_fields": [
+        [
+          "Code",
+          "A121"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "INVOICE\nCode: A121\nTotal: 120\nItem\nCount\nBook\n12",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.7893074731059982,
+      "order": 1,
+      "cell_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.26513299997895956
+    },
+    {
+      "index": 22,
+      "clean": false,
+      "method": "ocr",
+      "reference": [
+        "FATURA",
+        "Code: A122",
+        "Tutar: 120",
+        "\u00d6deme i\u015flemi",
+        "Item",
+        "Count",
+        "Book",
+        "12"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          185,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          205,
+          229
+        ],
+        [
+          60,
+          271,
+          256,
+          306
+        ],
+        [
+          80,
+          416,
+          142,
+          439
+        ],
+        [
+          80,
+          496,
+          166,
+          519
+        ],
+        [
+          510,
+          416,
+          583,
+          439
+        ],
+        [
+          510,
+          496,
+          546,
+          519
+        ]
+      ],
+      "cells": [
+        [
+          "Item",
+          "Book"
+        ],
+        [
+          "Count",
+          "12"
+        ]
+      ],
+      "expected_fields": [
+        [
+          "Code",
+          "A122"
+        ],
+        [
+          "Tutar",
+          "120"
+        ]
+      ],
+      "text": "FATURA\nCode: A122\nTutar: 120\n\u00d6deme i\u015flemi\nItem\nCount\nBook\n12",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.8364726607625034,
+      "order": 1,
+      "cell_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.26958900003228337
+    },
+    {
+      "index": 22,
+      "clean": true,
+      "method": "ocr",
+      "reference": [
+        "FATURA",
+        "Code: A122",
+        "Tutar: 120",
+        "\u00d6deme i\u015flemi",
+        "Item",
+        "Count",
+        "Book",
+        "12"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          185,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          205,
+          229
+        ],
+        [
+          60,
+          271,
+          256,
+          306
+        ],
+        [
+          80,
+          416,
+          142,
+          439
+        ],
+        [
+          80,
+          496,
+          166,
+          519
+        ],
+        [
+          510,
+          416,
+          583,
+          439
+        ],
+        [
+          510,
+          496,
+          546,
+          519
+        ]
+      ],
+      "cells": [
+        [
+          "Item",
+          "Book"
+        ],
+        [
+          "Count",
+          "12"
+        ]
+      ],
+      "expected_fields": [
+        [
+          "Code",
+          "A122"
+        ],
+        [
+          "Tutar",
+          "120"
+        ]
+      ],
+      "text": "FATURA\nCode: A122\nTutar: 120\n\u00d6deme i\u015flemi\nItem\nCount\nBook\n12",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.8814977518852192,
+      "order": 1,
+      "cell_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.2591891000047326
+    },
+    {
+      "index": 23,
+      "clean": false,
+      "method": "ocr",
+      "reference": [
+        "FORM",
+        "Code: A123",
+        "Total: 120"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          154,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A123"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "FORM\nCode: A123\nTotal: 120",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.9670912270056551,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.25761830003466457
+    },
+    {
+      "index": 23,
+      "clean": true,
+      "method": "ocr",
+      "reference": [
+        "FORM",
+        "Code: A123",
+        "Total: 120"
+      ],
+      "boxes": [
+        [
+          60,
+          66,
+          154,
+          89
+        ],
+        [
+          60,
+          136,
+          227,
+          159
+        ],
+        [
+          60,
+          206,
+          199,
+          229
+        ]
+      ],
+      "cells": [],
+      "expected_fields": [
+        [
+          "Code",
+          "A123"
+        ],
+        [
+          "Total",
+          "120"
+        ]
+      ],
+      "text": "FORM\nCode: A123\nTotal: 120",
+      "cer": 0.0,
+      "wer": 0.0,
+      "accuracy": 1.0,
+      "layout_precision": 1.0,
+      "layout_recall": 1.0,
+      "iou": 0.899584324035272,
+      "order": 1,
+      "cell_accuracy": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "seconds": 0.2579524000175297
+    }
+  ],
+  "pages_per_second": 3.881571360151179,
+  "peak_ram_mb": 73.33888
+}

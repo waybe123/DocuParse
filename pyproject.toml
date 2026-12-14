@@ -1,0 +1,22 @@
+[build-system]
+requires=["setuptools>=70","wheel"]
+build-backend="setuptools.build_meta"
+[project]
+name="docuparse"
+version="1.0.0"
+description="A local document intelligence SDK featuring hybrid OCR, document layout analysis, table extraction, structured field recognition, and reproducible document benchmarks."
+readme="README.md"
+license={file="LICENSE"}
+requires-python=">=3.10"
+dependencies=["numpy", "pypdfium2", "pillow", "opencv-python-headless", "scikit-learn", "psutil", "rapidfuzz","tesserocr"]
+[project.optional-dependencies]
+dev=["pytest","pytest-cov","ruff","build","matplotlib"]
+extras=["reportlab"]
+[project.scripts]
+docuparse="docuparse.cli:main"
+[tool.setuptools.packages.find]
+where=["src"]
+
+[tool.ruff.lint]
+select=['E4','E7','E9','F','I']
+
